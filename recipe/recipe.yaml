@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.0"
+  version: "4.1"
 
 package:
   name: zope.browser
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/z/zope.browser/zope_browser-${{ version }}.tar.gz
-  sha256: 7e5968051c776a37c412584c994468c5ff480e15af7961bf96232c85df1ad263
+  sha256: cd3e6ee2e95afa3e8d43109dc90be47e72b7d5a5341cf1ac83be52b135cfa98e
 
 build:
   number: 0
@@ -23,7 +23,6 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - setuptools
     - zope.interface
 
 tests:
